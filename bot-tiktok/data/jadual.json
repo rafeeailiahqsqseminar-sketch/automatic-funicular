@@ -7,16 +7,6 @@
   "next_id": 40,
   "senarai": [
     {
-      "id": 17,
-      "chat_id": 60167214,
-      "message_id": 30,
-      "tajuk": "final v2 tg",
-      "caption": "Rahsia bisikan ibu ketika anak masih kecil, Part 2.\n\nKisah seorang anak yang selalu dimarahi, dan rumah yang hampir setiap pagi kecoh. Dalam Part 2 ini Cikgu ceritakan apa yang berlaku bila adik ditolak dan ibu mula sedih, serta mengapa anak kadang-kadang tak menangis di depan ibu. Tonton sampai habis, dan kongsikan kepada ibu bapa yang perlu tahu.\n\n#RahsiaBisikanIbu #AnakTidur #Komuniti",
-      "slot": "2026-12-03T20:30",
-      "dihantar": true,
-      "dihantar_pada": "2026-12-03T20:30"
-    },
-    {
       "id": 18,
       "chat_id": 60167214,
       "message_id": 31,
@@ -157,7 +147,8 @@
       "file_id": "BAACAgUAAxkBAANYav_YNt4MzXc5I_LNZ48sDArgeSsAArIlAAKa2QFUBPcoHcvwvN49BA",
       "mime": "video/mp4",
       "slot": "2026-12-17T20:30",
-      "dihantar": false
+      "dihantar": true,
+      "dihantar_pada": "2026-12-17T20:30"
     },
     {
       "id": 32,
