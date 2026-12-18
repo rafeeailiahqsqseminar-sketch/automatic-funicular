@@ -7,16 +7,6 @@
   "next_id": 40,
   "senarai": [
     {
-      "id": 18,
-      "chat_id": 60167214,
-      "message_id": 31,
-      "tajuk": "final v1 tg",
-      "caption": "Rahsia bisikan ibu ketika anak masih kecil, Part 3.\n\nBila malam tiba dan anak mula tenang, ada satu perkara yang ibu sering terlepas. Dalam Part 3 ini Cikgu kongsikan tentang ibu yang duduk di tepi katil, kenangan ketika anak baru dilahirkan, dan mengapa kata-kata yang keluar bila marah boleh mengubah suasana. Tonton sampai habis, dan kongsikan kepada ibu bapa yang perlu tahu.\n\n#RahsiaBisikanIbu #AnakTidur #Komuniti",
-      "slot": "2026-12-04T20:30",
-      "dihantar": true,
-      "dihantar_pada": "2026-12-04T20:30"
-    },
-    {
       "id": 19,
       "chat_id": 60167214,
       "message_id": 32,
@@ -159,7 +149,8 @@
       "file_id": "BAACAgUAAxkBAANeawKTlEFYVRpt0952HtPPCSlx-RYAAlQjAALAyxhUJTMgMN2pp5Y9BA",
       "mime": "video/quicktime",
       "slot": "2026-12-18T20:30",
-      "dihantar": false
+      "dihantar": true,
+      "dihantar_pada": "2026-12-18T21:22"
     },
     {
       "id": 33,
