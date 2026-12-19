@@ -161,7 +161,8 @@
       "file_id": "BAACAgUAAxkBAANuawMnj_z4UyBNxZs01GOPyPw01HkAAjwiAAKBwxhUOwOfsGN3V7I9BA",
       "mime": "video/mp4",
       "slot": "2026-12-19T20:30",
-      "dihantar": false
+      "dihantar": true,
+      "dihantar_pada": "2026-12-19T20:30"
     },
     {
       "id": 34,
