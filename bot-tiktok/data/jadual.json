@@ -7,16 +7,6 @@
   "next_id": 40,
   "senarai": [
     {
-      "id": 24,
-      "chat_id": 60167214,
-      "message_id": 60,
-      "tajuk": "final",
-      "caption": "🔍 Kerja tak henti dari pagi ke malam, tapi rezeki dan peluang seakan lari dari genggaman...\nIni bukan semata-mata kerana usaha anda kurang.\n\nLuka ini sering bermula dari cara kita menerima dan menanggung beban perasaan sejak lama.\nIa tersimpan dalam tubuh sebagai letih dan sesak yang berulang, walaupun kita sudah cuba kuat.\n\n✨ Video ini: RADAR JIWA: PARADOKS PEMANCAR & PENERIMA\nAnda tidak bersendirian, dan ini bukan salah anda.\n\n👇 Kelas percuma \"Bebas dari Masa Lalu\" (3 hari, 15 minit sehari):\nhttps://bebas-tarik-rezeki.netlify.app/\n\nRafee Ailiah\nSahabat Hati & Fikiran Anda\n#tiktok\n#komuniti\n\n6 nov 2026 Posting Tiktok",
-      "slot": "2026-12-10T20:30",
-      "dihantar": true,
-      "dihantar_pada": "2026-12-10T20:30"
-    },
-    {
       "id": 25,
       "chat_id": 60167214,
       "message_id": 62,
@@ -171,7 +161,8 @@
       "file_id": "BAACAgUAAxkBAAOEawcayENhXVcVUwABY7r0vz4H8-cSAAL2JgACU-U4VOfHmRfB_YF1PQQ",
       "mime": "video/mp4",
       "slot": "2026-12-24T20:30",
-      "dihantar": false
+      "dihantar": true,
+      "dihantar_pada": "2026-12-24T20:30"
     },
     {
       "id": 39,
