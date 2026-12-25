@@ -1,6 +1,6 @@
 {
   "owner_chat_id": 60167214,
-  "offset": 954605988,
+  "offset": 954606045,
   "masa": [
     "20:30"
   ],
@@ -173,7 +173,8 @@
       "file_id": "BAACAgUAAxkBAAOFawca-VPdlBQfp74w9tSBGiFSNMkAAvcmAAJT5ThUk11Wrl4Sbog9BA",
       "mime": "video/mp4",
       "slot": "2026-12-25T20:30",
-      "dihantar": false
+      "dihantar": true,
+      "dihantar_pada": "2026-12-25T22:40"
     }
   ],
   "group_id": null,
